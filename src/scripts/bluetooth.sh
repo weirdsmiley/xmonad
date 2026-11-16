@@ -8,7 +8,7 @@ for DEVICE in $DEVICES
 do
     if [[ $DEVICE =~ $regex ]]; then
         STATUS=$(bluetoothctl info $DEVICE | grep "Connected" | awk '{print $2}')
-        if [ $STATUS = "yes" ]; then
+        if [[ $STATUS =~ "yes" ]]; then
             ICON=""
             COLOR="#DFDFDF"
         fi
