@@ -165,6 +165,7 @@ startupApps = do
   spawnOnce "picom"
   spawnOnce "unclutter --timeout 2 --ignore-scrolling"
   spawnOnce "xrdb -merge /home/manas/.Xresources"
+  spawnOnce "xrandr -s 1920x1080 --rate 100"
   -- spawnOnce "setxkbmap -option ctrl:nocaps"
   -- spawnOnce "xcape -e 'Control_L=Escape' -t 1000"
   -- spawnOnce "easyeffects --gapplication-service"
